@@ -1,0 +1,20 @@
+[
+  {
+    "fold": 1,
+    "held_out_groups": [
+      "subject_Rusham"
+    ]
+  },
+  {
+    "fold": 2,
+    "held_out_groups": [
+      "subject_Chethan"
+    ]
+  },
+  {
+    "fold": 3,
+    "held_out_groups": [
+      "subject_Vishnu"
+    ]
+  }
+]

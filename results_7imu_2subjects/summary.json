@@ -1,0 +1,103 @@
+{
+  "mode": "7imu",
+  "selected_features": [
+    "LeftShank_acc_x",
+    "LeftShank_acc_y",
+    "LeftShank_acc_z",
+    "LeftShank_gyr_x",
+    "LeftShank_gyr_y",
+    "LeftShank_gyr_z",
+    "RightShank_acc_x",
+    "RightShank_acc_y",
+    "RightShank_acc_z",
+    "RightShank_gyr_x",
+    "RightShank_gyr_y",
+    "RightShank_gyr_z",
+    "LeftThigh_acc_x",
+    "LeftThigh_acc_y",
+    "LeftThigh_acc_z",
+    "LeftThigh_gyr_x",
+    "LeftThigh_gyr_y",
+    "LeftThigh_gyr_z",
+    "RightThigh_acc_x",
+    "RightThigh_acc_y",
+    "RightThigh_acc_z",
+    "RightThigh_gyr_x",
+    "RightThigh_gyr_y",
+    "RightThigh_gyr_z",
+    "Torso_acc_x",
+    "Torso_acc_y",
+    "Torso_acc_z",
+    "Torso_gyr_x",
+    "Torso_gyr_y",
+    "Torso_gyr_z",
+    "RightFoot_acc_x",
+    "RightFoot_acc_y",
+    "RightFoot_acc_z",
+    "RightFoot_gyr_x",
+    "RightFoot_gyr_y",
+    "RightFoot_gyr_z",
+    "LeftFoot_acc_x",
+    "LeftFoot_acc_y",
+    "LeftFoot_acc_z",
+    "LeftFoot_gyr_x",
+    "LeftFoot_gyr_y",
+    "LeftFoot_gyr_z"
+  ],
+  "n_channels": 42,
+  "number_of_windows": 6531,
+  "epochs": 100,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "split_mode": "subjects",
+  "n_folds": 2,
+  "recording_files": [
+    "/home/rusham/Downloads/Gait_Estimation_Labeled_Data/20261110_0_5mph_Vishnu_labeled.csv",
+    "/home/rusham/Downloads/Gait_Estimation_Labeled_Data/20261110_1_5mph_Vishnu_labeled.csv",
+    "/home/rusham/Downloads/Gait_Estimation_Labeled_Data/20261112_0_5mph_Chethan_labeled.csv",
+    "/home/rusham/Downloads/Gait_Estimation_Labeled_Data/20261112_1_0_Chethan_labeled.csv",
+    "/home/rusham/Downloads/Gait_Estimation_Labeled_Data/20261112_1_5_Chethan_labeled.csv"
+  ],
+  "overall_left_accuracy": 0.6286939212984229,
+  "overall_right_accuracy": 0.5922523350176083,
+  "left_confusion_matrix_0_swing_1_stance": [
+    [
+      1275,
+      918
+    ],
+    [
+      1507,
+      2831
+    ]
+  ],
+  "right_confusion_matrix_0_swing_1_stance": [
+    [
+      164,
+      2309
+    ],
+    [
+      354,
+      3704
+    ]
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "n_train": 2656,
+      "n_test": 3875,
+      "left_accuracy": 0.6038709677419355,
+      "right_accuracy": 0.5894193548387097,
+      "left_macro_f1": 0.6029561787778397,
+      "right_macro_f1": 0.3754812318441184
+    },
+    {
+      "fold": 2,
+      "n_train": 3875,
+      "n_test": 2656,
+      "left_accuracy": 0.6649096385542169,
+      "right_accuracy": 0.5963855421686747,
+      "left_macro_f1": 0.4119467472284498,
+      "right_macro_f1": 0.476260551193153
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "mode": "6imu",
+  "selected_features": [
+    "LeftShank_acc_x",
+    "LeftShank_acc_y",
+    "LeftShank_acc_z",
+    "LeftShank_gyr_x",
+    "LeftShank_gyr_y",
+    "LeftShank_gyr_z",
+    "RightShank_acc_x",
+    "RightShank_acc_y",
+    "RightShank_acc_z",
+    "RightShank_gyr_x",
+    "RightShank_gyr_y",
+    "RightShank_gyr_z",
+    "LeftThigh_acc_x",
+    "LeftThigh_acc_y",
+    "LeftThigh_acc_z",
+    "LeftThigh_gyr_x",
+    "LeftThigh_gyr_y",
+    "LeftThigh_gyr_z",
+    "RightThigh_acc_x",
+    "RightThigh_acc_y",
+    "RightThigh_acc_z",
+    "RightThigh_gyr_x",
+    "RightThigh_gyr_y",
+    "RightThigh_gyr_z",
+    "Torso_acc_x",
+    "Torso_acc_y",
+    "Torso_acc_z",
+    "Torso_gyr_x",
+    "Torso_gyr_y",
+    "Torso_gyr_z",
+    "RightFoot_acc_x",
+    "RightFoot_acc_y",
+    "RightFoot_acc_z",
+    "RightFoot_gyr_x",
+    "RightFoot_gyr_y",
+    "RightFoot_gyr_z"
+  ],
+  "n_channels": 36,
+  "number_of_windows": 11142,
+  "epochs": 100,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "split_mode": "subjects",
+  "n_folds": 3,
+  "recording_files": [
+    "/home/rusham/Downloads/Gait_Estimation_Labeled_Data/20261030_0_5mph_Rusham_labeled.csv",
+    "/home/rusham/Downloads/Gait_Estimation_Labeled_Data/20261030_1_0mph_Rusham_labeled.csv",
+    "/home/rusham/Downloads/Gait_Estimation_Labeled_Data/20261030_1_5mph_Rusham_labeled.csv",
+    "/home/rusham/Downloads/Gait_Estimation_Labeled_Data/20261030_2_0mph_Rusham_labeled.csv",
+    "/home/rusham/Downloads/Gait_Estimation_Labeled_Data/20261110_0_5mph_Vishnu_labeled.csv",
+    "/home/rusham/Downloads/Gait_Estimation_Labeled_Data/20261110_1_5mph_Vishnu_labeled.csv",
+    "/home/rusham/Downloads/Gait_Estimation_Labeled_Data/20261112_0_5mph_Chethan_labeled.csv",
+    "/home/rusham/Downloads/Gait_Estimation_Labeled_Data/20261112_1_0_Chethan_labeled.csv",
+    "/home/rusham/Downloads/Gait_Estimation_Labeled_Data/20261112_1_5_Chethan_labeled.csv"
+  ],
+  "overall_left_accuracy": 0.802907915993538,
+  "overall_right_accuracy": 0.7975228863758751,
+  "left_confusion_matrix_0_swing_1_stance": [
+    [
+      2792,
+      1268
+    ],
+    [
+      928,
+      6154
+    ]
+  ],
+  "right_confusion_matrix_0_swing_1_stance": [
+    [
+      2713,
+      1633
+    ],
+    [
+      623,
+      6173
+    ]
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "n_train": 6531,
+      "n_test": 4611,
+      "left_accuracy": 0.8601171112556929,
+      "right_accuracy": 0.9054435046627629,
+      "left_macro_f1": 0.8467887004969832,
+      "right_macro_f1": 0.9011684406960304
+    },
+    {
+      "fold": 2,
+      "n_train": 7267,
+      "n_test": 3875,
+      "left_accuracy": 0.8108387096774193,
+      "right_accuracy": 0.7086451612903226,
+      "left_macro_f1": 0.793325679146571,
+      "right_macro_f1": 0.6365341095691132
+    },
+    {
+      "fold": 3,
+      "n_train": 8486,
+      "n_test": 2656,
+      "left_accuracy": 0.6920180722891566,
+      "right_accuracy": 0.7398343373493976,
+      "left_macro_f1": 0.6546185811530476,
+      "right_macro_f1": 0.7156216012771567
+    }
+  ]
+}
